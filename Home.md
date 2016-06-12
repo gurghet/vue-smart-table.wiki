@@ -1,1 +1,3 @@
-Welcome to the vue-smart-table wiki!
+# Vue Smart Table
+
+- Props
