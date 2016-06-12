@@ -8,6 +8,7 @@ Property | Type | Default | Description
 `delete` | boolean | false | Adds a column to http `DELETE` a single value
 `body-field` | string | `"body"` | The property in `body` that contains the actual data
 `actions` | array or object | The bulk actions you can perform on data
+`auto-refresh` | boolean | Asks the server for a new list after an action
 `add-row` | boolean | false | Adds an empty row at the end of the table you can add
 `editable` | boolean or array | true | The fields you can double click to edit
 `order-by` | array or object | none | A list of columns on which to sort
