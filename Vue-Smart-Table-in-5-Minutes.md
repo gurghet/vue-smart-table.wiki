@@ -1,4 +1,4 @@
-Let's say you want to consume a complicated json [`http://api.randomuser.me/?page=1&results=1&seed=a`](http://www.jsoneditoronline.org/?id=c52f350c10290b730a49e0187d3282fd) but you don't have much time.
+Let's say you want to consume a complicated json [`http://api.randomuser.me/?page=1&results=20&seed=a`](http://www.jsoneditoronline.org/?id=c52f350c10290b730a49e0187d3282fd) but you don't have much time.
 
 First, you'd like two things, for Smart Table to gather the data from that endpoint (`endpoint`) and to do it on start (`auto-load`), you'd write:
 
