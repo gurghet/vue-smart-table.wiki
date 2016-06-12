@@ -80,7 +80,7 @@ We need to edit the `header` prop to this:
 ></smart-table>
 ```
 
-![](http://s33.postimg.org/ur6mcb5u7/2016_06_12_20_01_37.png)
+![](http://s33.postimg.org/vgy6kbgpb/2016_06_12_19_53_54.png)
 
 We can use the dot notation to navigate the data and print the right columns. Also, we would like the picture to render directly in the page, not a lousy link.
 
