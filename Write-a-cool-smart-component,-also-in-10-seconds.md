@@ -6,15 +6,17 @@ Vue.component('genderize', {})
 ```
 
 2 - Write the template
-``` HTML
-<p>{{gender}}</p>
+``` javascript
+template: '<p>{{gender}}</p>'
 ```
 
 3 - Write the logic in the `ready ()` hook
 ``` javascript
-this.$http.get(
-  'https://api.genderize.io/?name='+this.value.name
-).then(r => this.$set('gender', r.data.gender))
+ready () {
+  this.$http.get(
+    'https://api.genderize.io/?name='+this.value.name
+  ).then(r => this.$set('gender', r.data.gender))
+}
 ```
 
 4 - **Done!** You just wrote a component that will tell the gender of our rows!
