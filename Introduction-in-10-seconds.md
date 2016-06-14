@@ -1,5 +1,6 @@
-1. Open [codepen.io](http://codepen.io/gurghet/pen/PzNvWQ)
-2. HTML:
+1 - Open [codepen.io](http://codepen.io/gurghet/pen/PzNvWQ)
+
+2 - HTML:
 ``` HTML5
 <smart-table 
             :body="body" 
@@ -7,7 +8,7 @@
             >
 </smart-table>
 ```
-3. Javascript
+3 - Javascript
 ``` javascript
 new Vue({
   el: 'body',
@@ -19,7 +20,8 @@ new Vue({
   }
 })
 ```
-4. ???
-5. [Profit!](http://codepen.io/gurghet/pen/aZNMMj)
+4 - ???
+
+5 - [Profit!](http://codepen.io/gurghet/pen/aZNMMj)
 
 ![](http://s32.postimg.org/ner6grlg5/2016_06_14_20_45_55.png)
