@@ -7,7 +7,7 @@ Vue.component('genderize', {})
 
 2 - Write the template
 ``` HTML
-<p>{{gender}}</p>'
+<p>{{gender}}</p>
 ```
 
 3 - Write the logic in the `ready ()` hook
