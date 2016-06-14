@@ -1,0 +1,39 @@
+> This tutorial builds upon the previous [10 seconds tutorial](https://github.com/gurghet/vue-smart-table/wiki/Introduction-in-10-seconds).
+
+1 - Write an empty component `<genderize>`
+``` javascript
+Vue.component('genderize', {})
+```
+
+2 - Write the template
+``` HTML
+<p>{{gender}}</p>'
+```
+
+3 - Write the logic in the `ready ()` hook
+``` javascript
+this.$http.get(
+  'https://api.genderize.io/?name='+this.value.name
+).then(r => this.$set('gender', r.data.gender))
+```
+
+4 - Done! You just wrote a component that will tell the gender of our rows!
+
+We can add this component to our previous smart table like this:
+
+``` HTML
+<smart-table 
+            :body="body" 
+            :order-by="['name']"
+            :header="{name:'name', 'name+': 'gender'}"
+            >
+  <genderize slot="name+"></genderize>
+</smart-table>
+```
+
+[DEMO](http://codepen.io/gurghet/pen/vKGwVd)
+
+### Explanation
+
+> The column `name+` is a derived column, it will simply duplicate the name column in this case but it will wrap it in an object, that's why in the component we write `this.value.name` to read the name.
+> Then we ask a webservice to provide a gender, and we return it to the view.
