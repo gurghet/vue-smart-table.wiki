@@ -30,7 +30,7 @@ We can add this component to our previous smart table like this:
   <genderize slot="name+"></genderize>
 </smart-table>
 ```
-
+![](http://postimg.org/image/lk51wnhvb/)
 [DEMO](http://codepen.io/gurghet/pen/vKGwVd)
 
 ### Explanation
