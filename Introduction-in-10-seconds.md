@@ -1,7 +1,7 @@
 1 - Open [codepen.io](http://codepen.io/gurghet/pen/PzNvWQ)
 
 2 - HTML:
-``` HTML5
+``` HTML
 <smart-table 
             :body="body" 
             :order-by="['name']"
