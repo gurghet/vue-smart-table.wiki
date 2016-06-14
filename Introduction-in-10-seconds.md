@@ -21,3 +21,5 @@ new Vue({
 ```
 4. ???
 5. [Profit!](http://codepen.io/gurghet/pen/aZNMMj)
+
+![](http://s32.postimg.org/ner6grlg5/2016_06_14_20_45_55.png)
