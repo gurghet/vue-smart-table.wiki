@@ -17,7 +17,7 @@ this.$http.get(
 ).then(r => this.$set('gender', r.data.gender))
 ```
 
-4 - *Done!* You just wrote a component that will tell the gender of our rows!
+4 - **Done!** You just wrote a component that will tell the gender of our rows!
 ``` javascript
 Vue.component('genderize', {
   template: '<p>{{gender}}</p>',
