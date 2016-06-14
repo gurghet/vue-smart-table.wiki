@@ -18,6 +18,16 @@ this.$http.get(
 ```
 
 4 - *Done!* You just wrote a component that will tell the gender of our rows!
+``` javascript
+Vue.component('genderize', {
+  template: '<p>{{gender}}</p>',
+  ready () {
+      this.$http.get(
+        'https://api.genderize.io/?name='+this.value.name
+      ).then(r => this.$set('gender', r.data.gender))
+  }
+})
+```
 
 We can add this component to our previous smart table like this:
 
