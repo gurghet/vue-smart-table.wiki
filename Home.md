@@ -1,4 +1,5 @@
 # Vue Smart Table
 
+- [Introduction in 10 seconds](https://github.com/gurghet/vue-smart-table/wiki/Introduction-in-10-seconds)
 - [Introduction in 5 minutes](https://github.com/gurghet/vue-smart-table/wiki/Vue-Smart-Table-in-5-Minutes)
 - [Props](https://github.com/gurghet/vue-smart-table/wiki/Props)
