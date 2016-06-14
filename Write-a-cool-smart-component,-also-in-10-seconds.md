@@ -35,7 +35,7 @@ We can add this component to our previous smart table like this:
 
 ``` HTML
 <smart-table 
-            :body="body" 
+            :body="[{name: 'Bob'},{name: 'Alice'}]" 
             :order-by="['name']"
             :header="{name:'name', 'name+': 'gender'}"
             >
