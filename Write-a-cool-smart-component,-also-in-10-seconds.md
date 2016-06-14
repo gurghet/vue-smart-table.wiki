@@ -41,7 +41,6 @@ We can add this component to our previous smart table like this:
             >
   <genderize slot="name+"></genderize>
 </smart-table>
-</smart-table>
 ```
 ![](http://s31.postimg.org/hnrq0nwvv/2016_06_14_22_02_07.png)
 [DEMO](http://codepen.io/gurghet/pen/vKGwVd)
