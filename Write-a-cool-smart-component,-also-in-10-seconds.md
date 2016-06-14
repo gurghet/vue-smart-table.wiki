@@ -47,5 +47,5 @@ We can add this component to our previous smart table like this:
 
 ### Explanation
 
-> The column `name+` is a derived column, it will simply duplicate the name column in this case but it will wrap it in an object, that's why in the component we write `this.value.name` to read the name.
-> Then we ask a webservice to provide a gender, and we return it to the view.
+> The column `name+` is a derived column, it will simply duplicate the name column in this case but it will wrap it in an object, that's why in the component we write `v.name` to read the name instead of just `v`.
+> Then we ask a genderize.io to provide a gender, it will return a json with the `gender` property that we pass to the view.
