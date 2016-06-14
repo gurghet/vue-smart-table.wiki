@@ -35,11 +35,12 @@ We can add this component to our previous smart table like this:
 
 ``` HTML
 <smart-table 
-            :body="body" 
+            :body="[{name: 'Bob'},{name: 'Alice'}]" 
             :order-by="['name']"
             :header="{name:'name', 'name+': 'gender'}"
             >
   <genderize slot="name+"></genderize>
+</smart-table>
 </smart-table>
 ```
 ![](http://s31.postimg.org/hnrq0nwvv/2016_06_14_22_02_07.png)
