@@ -10,24 +10,24 @@ Vue.component('genderize', {})
 template: '<p>{{gender}}</p>'
 ```
 
-3 - Write the logic in the `ready ()` hook
+3 - Write a watcher for the `value` passed to the component
 ``` javascript
-ready () {
-  this.$http.get(
-    'https://api.genderize.io/?name='+this.value.name
-  ).then(r => this.$set('gender', r.data.gender))
-}
+watch: { 'value' (v) {
+ this.$http.get(
+   'https://api.genderize.io/?name='+v.name
+ ).then(r => this.$set('gender', r.data.gender))
+} }
 ```
 
 4 - **Done!** You just wrote a component that will tell the gender of our rows!
 ``` javascript
 Vue.component('genderize', {
   template: '<p>{{gender}}</p>',
-  ready () {
+  watch: { 'value' (v) {
       this.$http.get(
-        'https://api.genderize.io/?name='+this.value.name
+        'https://api.genderize.io/?name='+v.name
       ).then(r => this.$set('gender', r.data.gender))
-  }
+  } }
 })
 ```
 
