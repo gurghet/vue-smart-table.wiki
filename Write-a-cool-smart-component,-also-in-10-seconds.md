@@ -13,9 +13,8 @@ template: '<p>{{gender}}</p>'
 3 - Write a watcher for the `value` passed to the component
 ``` javascript
 watch: { 'value' (v) {
- this.$http.get(
-   'https://api.genderize.io/?name='+v.name
- ).then(r => this.$set('gender', r.data.gender))
+ this.$http.get('https://api.genderize.io/?name='+v.name)
+   .then(r => this.$set('gender', r.data.gender))
 } }
 ```
 
@@ -24,9 +23,8 @@ watch: { 'value' (v) {
 Vue.component('genderize', {
   template: '<p>{{gender}}</p>',
   watch: { 'value' (v) {
-      this.$http.get(
-        'https://api.genderize.io/?name='+v.name
-      ).then(r => this.$set('gender', r.data.gender))
+      this.$http.get('https://api.genderize.io/?name='+v.name)
+        .then(r => this.$set('gender', r.data.gender))
   } }
 })
 ```
