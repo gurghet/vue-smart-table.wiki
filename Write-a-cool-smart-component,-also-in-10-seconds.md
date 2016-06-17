@@ -7,25 +7,25 @@ Vue.component('genderize', {})
 
 2 - Write the template
 ``` javascript
-template: '<p>{{gender}}</p>'
+template: '<p>{{value}}</p>'
 ```
 
-3 - Write a watcher for the `value` passed to the component
+3 - In the `ready()` hook that sends a request to genderize.io
 ``` javascript
-watch: { 'value' (v) {
- this.$http.get('https://api.genderize.io/?name='+v.name)
-   .then(r => this.$set('gender', r.data.gender))
-} }
+ready () {
+  this.$http.get('https://api.genderize.io/?name=' + this.value.name)
+    .then(r => this.$set('value', r.data.gender))
+}
 ```
 
 4 - **Done!** You just wrote a component that will tell the gender of our rows!
 ``` javascript
 Vue.component('genderize', {
   template: '<p>{{gender}}</p>',
-  watch: { 'value' (v) {
-      this.$http.get('https://api.genderize.io/?name='+v.name)
-        .then(r => this.$set('gender', r.data.gender))
-  } }
+  ready () {
+    this.$http.get('https://api.genderize.io/?name=' + this.value.name)
+      .then(r => this.$set('value', r.data.gender))
+  }
 })
 ```
 
@@ -45,5 +45,5 @@ We can add this component to our previous smart table like this:
 
 ### Explanation
 
-> The column `name+` is a derived column, it will simply duplicate the name column in this case but it will wrap it in an object, that's why in the component we write `v.name` to read the name instead of just `v`.
+> The column `name+` is a derived column, it will simply duplicate the name column in this case but it will wrap it in an object, that's why in the component we write `this.value.name` to read the name instead of just `this.value`.
 > Then we ask a genderize.io to provide a gender, it will return a json with the `gender` property that we pass to the view.
