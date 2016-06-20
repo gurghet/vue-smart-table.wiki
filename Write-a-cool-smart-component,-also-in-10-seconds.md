@@ -10,7 +10,7 @@ Vue.component('genderize', {})
 template: '<p>{{value}}</p>'
 ```
 
-3 - In the `ready()` hook that sends a request to genderize.io
+3 - In the `ready()` hook, write a request to genderize.io
 ``` javascript
 ready () {
   this.$http.get('https://api.genderize.io/?name=' + this.value.name)
