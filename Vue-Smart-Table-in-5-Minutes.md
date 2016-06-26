@@ -9,7 +9,7 @@ First, you'd like two things, for Smart Table to gather the data from that endpo
 If you do this, you'll get an empty page because Smart Table by default looks for the json path `body` which is not present in our json. Instead we have the property `results`. Let's modify our code:
 
 ```html
-<smart-table :auto-load="true" endpoint="http://api.randomuser.me/?page=1&results=20" body-field="results">
+<smart-table :auto-load="true" endpoint="http://api.randomuser.me/?page=1&results=20" body-path="results">
 </smart-table>
 ```
 
@@ -25,7 +25,7 @@ We need to edit the `header` prop to this:
 <smart-table
   :auto-load="true"
   endpoint="http://api.randomuser.me/?page=1&results=20"
-  body-field="results"
+  body-path="results"
   :header="{'name.first': 'Name', 'picture.thumbnail': 'Avatar'}"
 ></smart-table>
 ```
@@ -55,7 +55,7 @@ To add it to our Smart Table we will just tell what in which column it should ap
 <smart-table
   :auto-load="true"
   endpoint="http://api.randomuser.me/?page=1&results=20"
-  body-field="results"
+  body-path="results"
   :header="{'name.first': 'Name', 'picture.thumbnail': 'Avatar'}"
 >
   <src2img slot="picture.thumbnail"></src2img>
@@ -74,7 +74,7 @@ If you want to order by name, you will have to tell this explicitly to the table
 <smart-table
   :auto-load="true"
   endpoint="http://api.randomuser.me/?page=1&results=20"
-  body-field="results"
+  body-path="results"
   :header="{'name.first': 'Name', 'picture.thumbnail': 'Avatar'}"
   :order-by="['name.first']"
 >
