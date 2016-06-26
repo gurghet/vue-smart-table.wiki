@@ -26,7 +26,7 @@ We need to edit the `header` prop to this:
   :auto-load="true"
   endpoint="http://api.randomuser.me/?page=1&results=20"
   body-path="results"
-  :header="{'name.first': 'Name', 'picture.thumbnail': 'Avatar'}"
+  :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
 ></smart-table>
 ```
 
@@ -56,7 +56,7 @@ To add it to our Smart Table we will just tell what in which column it should ap
   :auto-load="true"
   endpoint="http://api.randomuser.me/?page=1&results=20"
   body-path="results"
-  :header="{'name.first': 'Name', 'picture.thumbnail': 'Avatar'}"
+  :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
 >
   <src2img slot="picture.thumbnail"></src2img>
 </smart-table>
@@ -75,7 +75,7 @@ If you want to order by name, you will have to tell this explicitly to the table
   :auto-load="true"
   endpoint="http://api.randomuser.me/?page=1&results=20"
   body-path="results"
-  :header="{'name.first': 'Name', 'picture.thumbnail': 'Avatar'}"
+  :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
   :order-by="['name.first']"
 >
   <src2img slot="picture.thumbnail"></src2img>
