@@ -3,7 +3,7 @@ Property | Type | Default | Description
 `body` | array | undefined | Synchronously loaded data, either this or use `auto-load`
 `auto-load` | boolean | false | If true it will make a `GET` request to the endpoint to populate `body`
 `endpoint` | string | `"http://localhost:8080"` | This is the URL that will be queried for the resources
-`header` | array or object | none | The header is responsible for creating the columns
+`header` | array | none | The header is responsible for creating the columns
 `id-col` | string | `"_id"` | This is the column used to identify a row when sending bulk actions
 `delete` | boolean | false | Adds a column to http `DELETE` a single value
 `body-path` | string | `"body"` | The property in `body` or the json at the endpoint that contains the actual data
