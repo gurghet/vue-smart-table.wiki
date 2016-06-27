@@ -39,7 +39,10 @@ We can add this component to our previous smart table like this:
 <smart-table 
             :body="[{name: 'Bob'},{name: 'Alice'}]" 
             :order-by="['name']"
-            :header="{name:'name', 'name+': 'gender'}"
+            :header="[
+                     {key: 'name'},
+                     {key: 'name+', label: 'gender'}
+                     ]"
             >
   <genderize slot="name+"></genderize>
 </smart-table>
