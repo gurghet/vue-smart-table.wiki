@@ -1,6 +1,6 @@
 > This tutorial builds upon the previous [10 seconds tutorial](https://github.com/gurghet/vue-smart-table/wiki/Introduction-in-10-seconds).
 
-In the next 10 seconds we are going to write a component that tells us if our rows are male or female.
+In the next 30 seconds we are going to write a component that tells us if our rows are male or female.
 
 1 - Write an empty component `<genderize>`
 ``` javascript
