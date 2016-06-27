@@ -29,6 +29,8 @@ Vue.component('genderize', {
 })
 ```
 
+***
+
 We can add this component to our previous smart table like this:
 
 ``` HTML
