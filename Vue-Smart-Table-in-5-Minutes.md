@@ -3,13 +3,18 @@ Let's say you want to consume a complicated json [`http://api.randomuser.me/?pag
 First, you'd like two things, for Smart Table to gather the data from that endpoint (`endpoint`) and to do it on start (`auto-load`), you'd write:
 
 ```html
-<smart-table :auto-load="true" endpoint="http://api.randomuser.me/?page=1&results=20"></smart-table>
+<smart-table
+  :auto-load="true"
+  endpoint="http://api.randomuser.me/?page=1&results=20"></smart-table>
 ```
 
 If you do this, you'll get an empty page because Smart Table by default looks for the json path `body` which is not present in our json. Instead we have the property `results`. Let's modify our code:
 
 ```html
-<smart-table :auto-load="true" endpoint="http://api.randomuser.me/?page=1&results=20" body-path="results">
+<smart-table
+  :auto-load="true"
+  endpoint="http://api.randomuser.me/?page=1&results=20"
+  body-path="results">
 </smart-table>
 ```
 
