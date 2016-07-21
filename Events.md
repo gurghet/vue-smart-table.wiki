@@ -1,0 +1,1 @@
+You can broadcast the following events to Vue Smart Table
