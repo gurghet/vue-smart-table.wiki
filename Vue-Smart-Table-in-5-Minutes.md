@@ -61,7 +61,10 @@ To add it to our Smart Table we will just tell what in which column it should ap
   :auto-load="true"
   endpoint="http://api.randomuser.me/?results=20"
   body-path="results"
-  :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
+  :header="[
+    {key: 'name.first', label: 'Name'},
+    {key: 'picture.thumbnail', label: 'Avatar'}
+  ]"
 >
   <src2img slot="picture.thumbnail"></src2img>
 </smart-table>
