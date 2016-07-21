@@ -8,7 +8,6 @@ In filter you can put a string or a function. If you put a string, the filtering
 
 For example if you want to filter for the word "red" you will write:
 
-    ``` javascript
     this.$broadcast('filter', {filter: function () {
       return function (rowValue) {
         return rowValue === 'red'
