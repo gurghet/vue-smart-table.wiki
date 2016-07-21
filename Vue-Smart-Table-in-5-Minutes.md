@@ -5,7 +5,7 @@ First, you'd like two things, for Smart Table to gather the data from that endpo
 ```html
 <smart-table
   :auto-load="true"
-  endpoint="http://api.randomuser.me/?page=1&results=20"></smart-table>
+  endpoint="http://api.randomuser.me/?results=20"></smart-table>
 ```
 
 If you do this, you'll get an empty page because Smart Table by default looks for the json path `body` which is not present in our json. Instead we have the property `results`. Let's modify our code:
@@ -13,7 +13,7 @@ If you do this, you'll get an empty page because Smart Table by default looks fo
 ```html
 <smart-table
   :auto-load="true"
-  endpoint="http://api.randomuser.me/?page=1&results=20"
+  endpoint="http://api.randomuser.me/?results=20"
   body-path="results">
 </smart-table>
 ```
@@ -29,7 +29,7 @@ We need to edit the `header` prop to this:
 ```html
 <smart-table
   :auto-load="true"
-  endpoint="http://api.randomuser.me/?page=1&results=20"
+  endpoint="http://api.randomuser.me/?results=20"
   body-path="results"
   :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
 ></smart-table>
@@ -59,7 +59,7 @@ To add it to our Smart Table we will just tell what in which column it should ap
 ``` html
 <smart-table
   :auto-load="true"
-  endpoint="http://api.randomuser.me/?page=1&results=20"
+  endpoint="http://api.randomuser.me/?results=20"
   body-path="results"
   :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
 >
