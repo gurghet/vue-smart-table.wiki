@@ -36,6 +36,10 @@ Just add a method to your component named `filterFunction`
       }
     }
 
+This way you can just send a string with the term in the `filter` message.
+
+### Filtered Rows Appearance
+
 The default action for a filter is to append the classes `smart-filter custom-filter` to the `<tr>` (table row). The `smart-filter` class will be an injected rule, namely it is
 
     .smart-filter {
