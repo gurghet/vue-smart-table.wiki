@@ -48,10 +48,7 @@ Every component is just a vue component, it will be rendered inside each cell of
 
 ``` javascript
 Vue.component('src2img', {
-  template: '<img :src="value"></img>',
-  data () {
-    return { value: '' }
-  }
+  template: '<img :src="value"></img>'
 })
 ```
 
