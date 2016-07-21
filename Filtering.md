@@ -22,6 +22,20 @@ Normally you want to filter for some dynamic value, for example for a value ente
       }
     }})
 
+Furthermore you don't want to pass a function directly *in* the object. Since you usually need customized filtering function when dealing with complex objects and therefore most probably smart components, the recommended way is to put the customized filter inside the component itself.
+
+Just add a method to your component named `filterFunction`
+
+    methods: {
+      filterFunction: function () {
+        function (term) {
+          return function (rowValue) {
+            return rowValue === term
+          }
+        }
+      }
+    }
+
 The default action for a filter is to append the classes `smart-filter custom-filter` to the `<tr>` (table row). The `smart-filter` class will be an injected rule, namely it is
 
     .smart-filter {
