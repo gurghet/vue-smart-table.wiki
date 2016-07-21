@@ -31,7 +31,10 @@ We need to edit the `header` prop to this:
   :auto-load="true"
   endpoint="http://api.randomuser.me/?results=20"
   body-path="results"
-  :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
+  :header="[
+    {key: 'name.first', label: 'Name'},
+    {key: 'picture.thumbnail', label: 'Avatar'}
+  ]"
 ></smart-table>
 ```
 
