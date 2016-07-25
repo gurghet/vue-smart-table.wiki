@@ -66,7 +66,7 @@ To add it to our Smart Table we will just tell what in which column it should ap
     {key: 'picture.thumbnail', label: 'Avatar'}
   ]"
 >
-  <src2img slot="picture.thumbnail"></src2img>
+  <src2img col="picture.thumbnail"></src2img>
 </smart-table>
 ```
 
@@ -86,7 +86,7 @@ If you want to order by name, you will have to tell this explicitly to the table
   :header="[{key: 'name.first', label: 'Name'}, {key: 'picture.thumbnail', label: 'Avatar'}]"
   :order-by="['name.first']"
 >
-  <src2img slot="picture.thumbnail"></src2img>
+  <src2img col="picture.thumbnail"></src2img>
 </smart-table>
 ```
 
