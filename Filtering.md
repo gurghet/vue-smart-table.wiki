@@ -29,11 +29,9 @@ Furthermore you don't want to pass a function directly *in* the object. Since yo
 Just add a method to your component named `filterFunction`
 
     methods: {
-      filterFunction: function () {
-        function (term) {
-          return function (rowValue) {
-            return rowValue === term
-          }
+      filterFunction: function (term) {
+        return function (rowValue) {
+          return rowValue === term
         }
       }
     }
