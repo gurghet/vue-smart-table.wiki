@@ -14,7 +14,7 @@ For example if you want to filter for the word "red" you will write:
       return function (rowValue) {
         return rowValue === 'red'
       }
-    }})
+    }, col: 'color'})
 
 Normally you want to filter for some dynamic value, for example for a value entered by the used in an input form, in this case just pass the filter term as an argument to the outer function and close over it.
 
@@ -22,7 +22,7 @@ Normally you want to filter for some dynamic value, for example for a value ente
       return function (rowValue) {
         return rowValue === term
       }
-    }})
+    }, col: 'color'})
 
 Furthermore you don't want to pass a function directly *in* the object. Since you usually need customized filtering function when dealing with complex objects and therefore most probably smart components, the recommended way is to put the customized filter inside the component itself.
 
@@ -37,6 +37,8 @@ Just add a method to your component named `filterFunction`
     }
 
 This way you can just send a string with the term in the `filter` message.
+
+    this.$broadcast('filter', {filter: 'dog', col: 'name'})
 
 ### Filtered Rows Appearance
 
