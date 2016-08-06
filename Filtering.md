@@ -38,7 +38,7 @@ Just add a method to your component named `filterFunction`
 
 This way you can just send a string with the term in the `filter` message.
 
-    this.$broadcast('filter', {filter: 'dog', col: 'name'})
+    this.$broadcast('filter', {filter: 'red', col: 'color'})
 
 ### Filtered Rows Appearance
 
