@@ -3,10 +3,8 @@
 2 - HTML:
 ``` HTML
 <smart-table 
-            :body="body" 
-            :order-by="['name']"
-            >
-</smart-table>
+  :body="body" 
+  :order-by="['name']"></smart-table>
 ```
 3 - Javascript
 ``` javascript
